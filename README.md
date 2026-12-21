@@ -4,7 +4,7 @@
 
 **Rishabh Tanwar** · Strategy Manager · B2B go-to-market across industrial product launches, platform GTM programmes and AI-enabled services (Siemens, IndiaMART, WNS)
 
-[One-page site](https://github.com/Rish108/B2B-GTM-Playbook) · [LinkedIn](https://www.linkedin.com/in/rishabhtanwar) 
+[One-page site](https://rish108.github.io/B2B-GTM-Playbook/) · [LinkedIn](https://www.linkedin.com/in/rishabhtanwar) 
 
 ---
 
