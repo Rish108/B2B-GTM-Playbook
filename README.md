@@ -78,7 +78,7 @@ The [playbook](playbook/PLAYBOOK.md) maps all 15 rules to their sources and says
 | [`playbook/OPERATING_MODEL.md`](playbook/OPERATING_MODEL.md) | Funnel, market coverage, team size, operating cadence and the first 90 days |
 | [`model/gtm_model.xlsx`](model/gtm_model.xlsx) | Excel version of the plan: change the blue cells, pick a scenario |
 | [`model/`](model/) | Python models (`gtm_model.py`, `operating_model.py`) and the chart script |
-| [`index.html`](index.html) | The one-page site, published with GitHub Pages |
+| [One-page site](https://rish108.github.io/B2B-GTM-Playbook/) | The landing page, built from `index.html` and published with GitHub Pages |
 
 Run the models (Python 3.9 or later):
 
