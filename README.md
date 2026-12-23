@@ -1,4 +1,4 @@
-# B2B GTM Playbook
+# AI-driven B2B GTM Playbook
 
 **Sell claims, not software: a gated ₹90 crore plan to win India's small hospitals**
 
