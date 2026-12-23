@@ -1,6 +1,6 @@
 # B2B GTM Playbook
 
-**How I decide where to play, how to win and what it is worth, shown on one market-entry case.**
+**Sell claims, not software: a gated ₹90 crore plan to win India's small hospitals**
 
 **Rishabh Tanwar** · Strategy Manager · B2B go-to-market across industrial product launches, platform GTM programmes and AI-enabled services (Siemens, IndiaMART, WNS)
 
@@ -12,7 +12,7 @@
 
 **Problem Statement** How should Reliance Jio build a software business for India's roughly 35,000 private hospitals with fewer than 100 beds?
 
-**The Conclusion** Enter through insured nursing homes with 10–50 beds. Sell faster insurance claims and fewer billing leaks, not software. Scale through certified local partners. Release ₹90 crore in three gated tranches, starting with a ₹25 crore pilot.
+**Recommendation** Enter through insured nursing homes with 10–50 beds. Sell faster insurance claims and fewer billing leaks, not software. Scale through certified local partners. Release ₹90 crore in three gated tranches, starting with a ₹25 crore pilot.
 
 | Base case | FY32 |
 |---|---|
