@@ -10,7 +10,7 @@
 
 ## The case in 60 seconds
 
-**Problem Statement** How should Reliance Jio build a software business for India's roughly 35,000 private hospitals with fewer than 100 beds?
+**Problem Statement** How should Telecom Leader build a software business for India's roughly 35,000 private hospitals with fewer than 100 beds?
 
 **Recommendation** Enter through insured nursing homes with 10–50 beds. Sell faster insurance claims and fewer billing leaks, not software. Scale through certified local partners. Release ₹90 crore in three gated tranches, starting with a ₹25 crore pilot.
 
@@ -22,7 +22,7 @@
 | Peak funding | ₹90 crore, in FY30 |
 | Return for a 30-bed hospital | 4.2× in year 1 |
 
-**[Read the one-page case →](case/README.md)** · [Executive deck, 15 slides (PDF)](case/jio-small-hospital-gtm-deck.pdf) · [Backup document, 26 pages (PDF)](case/jio-small-hospital-gtm-backup.pdf)
+**[Read the one-page case →](case/README.md)** · [Executive deck, 15 slides (PDF)](case/telecom-leader-small-hospital-gtm-deck.pdf) · [Backup document, 26 pages (PDF)](case/telecom-leader-small-hospital-gtm-backup.pdf)
 
 ## Three things this case shows
 
@@ -34,7 +34,7 @@ A 30-bed hospital gains about ₹15.2 lakh a year from fewer billing leaks, fewe
 
 ### 2. Distribution is the strategy
 
-Small hospitals are many, scattered and owner-run, so who sells and installs matters more than features. Certified local partners grow from 45% to 60% of new hospitals. At steady state a partner-sold hospital costs ₹88,600 all-in to acquire and pays that back in 6.1 months; a Jio direct sale costs ₹1.21 lakh and takes 8.4 months.
+Small hospitals are many, scattered and owner-run, so who sells and installs matters more than features. Certified local partners grow from 45% to 60% of new hospitals. At steady state a partner-sold hospital costs ₹88,600 all-in to acquire and pays that back in 6.1 months; a Telecom Leader direct sale costs ₹1.21 lakh and takes 8.4 months.
 
 <img src="assets/charts/unit_economics_by_channel.png" alt="Bar charts: payback and lifetime value to acquisition cost by channel, launch year and steady state" width="720">
 
@@ -94,6 +94,6 @@ This repository is the short version. The full working manual, about 17,000 word
 
 ## Disclaimer and licence
 
-An independent interview case built only on public sources and labelled estimates. It is not affiliated with or endorsed by Reliance Jio and uses no internal company data. Figures are model outputs unless a source is given; sources are listed in the [backup document](case/jio-small-hospital-gtm-backup.pdf), Section 12.
+An independent interview case built only on public sources and labelled estimates. “Telecom Leader” is a placeholder for a leading Indian telecom provider; the case is not affiliated with or endorsed by any telecom company and uses no internal company data. Figures are model outputs unless a source is given; sources are listed in the [backup document](case/telecom-leader-small-hospital-gtm-backup.pdf), Section 12.
 
 Code: [MIT](LICENSE). Documents, charts and PDFs: [CC BY 4.0](LICENSE-DOCS.md).
