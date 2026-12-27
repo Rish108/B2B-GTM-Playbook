@@ -1,6 +1,6 @@
 # The playbook: how I build a B2B go-to-market strategy
 
-This is the short form of my method: the order of work, 15 rules with the frameworks they build on, how the method changes by GTM motion, and how I keep the evidence honest. Each rule points to where it shows in the [Jio case](../case/README.md). The long form, with templates and research prompts, is the [full manual](https://github.com/Rish108/GTM-Manual).
+This is the short form of my method: the order of work, 15 rules with the frameworks they build on, how the method changes by GTM motion, and how I keep the evidence honest. Each rule points to where it shows in the [Telecom Leader case](../case/README.md). The long form, with templates and research prompts, is the [full manual](https://github.com/Rish108/GTM-Manual).
 
 ## 1. The order of work
 
@@ -36,7 +36,7 @@ The model sits at the centre. A failed check or a changed input goes back to the
 
 Where a rule builds on a published framework, the framework is named and linked. Where it does not, it is marked as my own practice.
 
-| # | Rule | Builds on | What I add | In the Jio case |
+| # | Rule | Builds on | What I add | In the Telecom Leader case |
 |---|---|---|---|---|
 | 1 | Lead with the answer | Minto's Pyramid Principle: conclusion first, then supporting arguments, then data ([think-cell summary](https://www.think-cell.com/en/resources/content-hub/using-the-pyramid-principle-to-build-better-powerpoint-presentations)) | Every slide title is a full sentence with a number | Deck slide 2 |
 | 2 | Make choices and name what you reject | *Playing to Win*: strategy as five linked choices, including where to play and how to win ([Farnam Street summary](https://fs.blog/2013/03/playing-to-win-how-strategy-really-works/)) | Each rejected option is listed with the reason | Backup document, Sections 5 and 7 |
@@ -58,10 +58,10 @@ Where a rule builds on a published framework, the framework is named and linked.
 
 The 15 rules hold for any B2B launch. What changes is where the money and the risk sit. This table is my view from practice, not a sourced benchmark.
 
-| Motion | Typical buyer | What decides success | Metric I watch first | The Jio case |
+| Motion | Typical buyer | What decides success | Metric I watch first | The Telecom Leader case |
 |---|---|---|---|---|
 | Partner-led, small businesses | Owner, short cycle, price-sensitive | Partner economics, go-live speed, cost to serve | Payback by channel | **This case** |
-| Enterprise, sales-led | Buying committee, long cycle | Account selection, proof of value, references | Win rate and sales-cycle length | Jio direct sales to 50–100 bed hospitals and chains |
+| Enterprise, sales-led | Buying committee, long cycle | Account selection, proof of value, references | Win rate and sales-cycle length | Telecom Leader direct sales to 50–100 bed hospitals and chains |
 | Product-led | User first, then a budget holder | Time to first value, conversion from free to paid | Activation and conversion rates | Not used: owners buy after a claims audit, not a trial |
 | Marketplace | Two sides with different needs | Liquidity on the scarcer side | Repeat transactions per participant | Not used |
 | Services and AI-enabled services | Operations or functional head | Measured outcome, delivery capacity | Outcome per unit of cost and utilisation | Implementation and customer success |
@@ -70,7 +70,7 @@ The 15 rules hold for any B2B launch. What changes is where the money and the ri
 
 **Confidence ratings.** High: stated directly by an official or primary source. Medium: derived from sources, or a benchmark with a clear build-up. Low: judgement or a weak source. Every Low assumption gets a pilot test and a sensitivity row.
 
-**AI-assisted, human-checked.** I use an AI research tool to find sources and draft. I then open every cited page before a number goes into the model. In the Jio case, that check found a figure credited to the National Health Claims Exchange that actually described a separate insurer-empanelment programme. The figure was corrected before submission.
+**AI-assisted, human-checked.** I use an AI research tool to find sources and draft. I then open every cited page before a number goes into the model. In the Telecom Leader case, that check found a figure credited to the National Health Claims Exchange that actually described a separate insurer-empanelment programme. The figure was corrected before submission.
 
 **Five review passes before anything goes out.**
 
