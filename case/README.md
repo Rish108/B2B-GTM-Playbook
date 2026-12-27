@@ -1,19 +1,19 @@
-# Jio's small-hospital business: the case on one page
+# Telecom Leader's small-hospital business: the case on one page
 
-*An independent interview case, November 2026. Built only on public sources and labelled estimates; not affiliated with or endorsed by Reliance Jio. Money in ₹ (1 lakh = 100,000; 1 crore = 10 million). Indian fiscal years: FY28 = April 2027 to March 2028.*
+*An independent interview case, November 2026. Built only on public sources and labelled estimates. “Telecom Leader” is a placeholder for a leading Indian telecom provider; the case is not affiliated with or endorsed by any telecom company. Money in ₹ (1 lakh = 100,000; 1 crore = 10 million). Indian fiscal years: FY28 = April 2027 to March 2028.*
 
-**Files:** [Executive deck, 15 slides (PDF)](jio-small-hospital-gtm-deck.pdf) · [Backup document, 26 pages (PDF)](jio-small-hospital-gtm-backup.pdf) · [Excel model](../model/gtm_model.xlsx) · [Python models](../model/)
+**Files:** [Executive deck, 15 slides (PDF)](telecom-leader-small-hospital-gtm-deck.pdf) · [Backup document, 26 pages (PDF)](telecom-leader-small-hospital-gtm-backup.pdf) · [Excel model](../model/gtm_model.xlsx) · [Python models](../model/)
 
 ## The brief
 
-Build Reliance Jio's business for small hospitals (fewer than 100 beds) around a hospital information management system: market opportunity, customer proposition, business model, go-to-market and scale-up plan, with assumptions, choices and data made explicit.
+Build Telecom Leader's business for small hospitals (fewer than 100 beds) around a hospital information management system: market opportunity, customer proposition, business model, go-to-market and scale-up plan, with assumptions, choices and data made explicit.
 
 ## The answer
 
 1. **Where to play.** Hospitals with 10–100 beds: 29,644 of the roughly 35,000 small private hospitals. Start with about 11,100 insured nursing homes with 10–50 beds, where claim losses are sharpest and payers already require online claims.
 2. **How to win.** Sell faster claims and fewer billing leaks, not software. A 30-bed hospital gains about ₹15.2 lakh a year for ₹3.6 lakh all-in, a 4.2× return, and recovers its cost in under three months.
-3. **The offer.** One per-bed subscription in three tiers (₹500, ₹850 and ₹1,250 per bed a month), with Jio connectivity bundled. The recommended Growth tier costs a 30-bed hospital about ₹3.1 lakh a year, inside the ₹3–12 lakh market range for 25–100 beds.
-4. **Go-to-market.** Certified local partners sell, install and give first-line support, growing from 45% to 60% of new hospitals; associations, insurers and state agencies supply leads; Jio's own sellers cover 50–100 bed hospitals and chains. Every hospital goes live in 14 days.
+3. **The offer.** One per-bed subscription in three tiers (₹500, ₹850 and ₹1,250 per bed a month), with Telecom Leader connectivity bundled. The recommended Growth tier costs a 30-bed hospital about ₹3.1 lakh a year, inside the ₹3–12 lakh market range for 25–100 beds.
+4. **Go-to-market.** Certified local partners sell, install and give first-line support, growing from 45% to 60% of new hospitals; associations, insurers and state agencies supply leads; Telecom Leader's own sellers cover 50–100 bed hospitals and chains. Every hospital goes live in 14 days.
 5. **Scale-up.** Three clusters, then 8 states, then 18 or more, with ₹90 crore released in three tranches only when each gate's tests are met.
 
 ## The numbers
@@ -31,7 +31,7 @@ Build Reliance Jio's business for small hospitals (fewer than 100 beds) around a
 
 The guardrails follow David Skok's widely used SaaS rules of thumb: lifetime value above three times acquisition cost, and acquisition cost recovered within 12 months ([SaaS Metrics 2.0](https://www.forentrepreneurs.com/saas-metrics-2/)). This case measures lifetime value in gross profit over five years, which is stricter than a revenue-based measure.
 
-<img src="../assets/charts/tam_sam_som.png" alt="Bar chart: TAM 1,797 crore, SAM 1,096 crore and Jio's FY32 revenue of 248 crore" width="720">
+<img src="../assets/charts/tam_sam_som.png" alt="Bar chart: TAM 1,797 crore, SAM 1,096 crore and Telecom Leader's FY32 revenue of 248 crore" width="720">
 
 <img src="../assets/charts/revenue_and_ebitda.png" alt="Bar charts: revenue rising to 248 crore and EBITDA turning positive in FY31, base case" width="720">
 
@@ -41,7 +41,7 @@ The guardrails follow David Skok's widely used SaaS rules of thumb: lifetime val
 |---|---|---|
 | Insured nursing homes, 10–50 beds | about 11,100 | **Beachhead from FY28**: sharpest claim losses; payback within one billing cycle |
 | Cash-led nursing homes, 10–50 beds | about 13,600 | Wave 2 from FY29: owner dashboard, pharmacy and cash control |
-| Established hospitals, 50–100 beds | about 5,000 | Jio direct sales from FY28 |
+| Established hospitals, 50–100 beds | about 5,000 | Telecom Leader direct sales from FY28 |
 | Micro nursing homes, under 10 beds | about 5,400 | Not a target: the government's ₹299-a-month outpatient app sets the price |
 
 Segment counts apply bed-size shares from NIPFP research to the 35,000 base case; the insured and digital shares are estimates to test (backup document, Sections 2 and 3).
@@ -81,10 +81,10 @@ The full release tests for each gate are in the backup document, Section 10.
 ## What I would ask in week one
 
 1. Which product partner, and on what terms: exclusivity below 100 beds, roadmap commitments, and who owns the customer and the data?
-2. How many hospitals in the three pilot clusters already buy Jio connectivity, and through which sales teams?
-3. What do Jio's existing enterprise and SME sellers already sell to hospitals, and at what win rates?
+2. How many hospitals in the three pilot clusters already buy Telecom Leader connectivity, and through which sales teams?
+3. What do Telecom Leader's existing enterprise and SME sellers already sell to hospitals, and at what win rates?
 4. Which insurers and third-party administrators would co-fund claims readiness, given that cleaner claims cut their own costs?
-5. Can Jio's field teams install connectivity within three days in tier-2 and tier-3 towns?
+5. Can Telecom Leader's field teams install connectivity within three days in tier-2 and tier-3 towns?
 6. What payback period and funding limits does the group set for new small-business ventures?
 7. Which data-protection commitments will hospitals ask for in contracts?
 
@@ -95,4 +95,4 @@ The full release tests for each gate are in the backup document, Section 10.
 - An AI research tool helped gather sources and draft; every figure was checked against its source page before submission.
 - The method is in the [playbook](../playbook/PLAYBOOK.md); the full working manual is in [Rish108/GTM-Manual](https://github.com/Rish108/GTM-Manual).
 
-**Sources:** listed in full in the [backup document](jio-small-hospital-gtm-backup.pdf), Section 12, and in the [full manual](https://github.com/Rish108/GTM-Manual/blob/main/GTM_STUDY_MANUAL.md#12-sources), Section 12.
+**Sources:** listed in full in the [backup document](telecom-leader-small-hospital-gtm-backup.pdf), Section 12, and in the [full manual](https://github.com/Rish108/GTM-Manual/blob/main/GTM_STUDY_MANUAL.md#12-sources), Section 12.
