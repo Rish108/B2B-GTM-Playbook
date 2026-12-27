@@ -1,11 +1,11 @@
 # The operating model: what the plan takes on the ground
 
-A plan says how many customers to win; an operating model says how many conversations, people and reviews that takes. This page turns the Jio base case into a funnel, a team, a cadence and a first 90 days. Numbers come from [`model/operating_model.py`](../model/operating_model.py) and the "Operating model" sheet of the [Excel model](../model/gtm_model.xlsx).
+A plan says how many customers to win; an operating model says how many conversations, people and reviews that takes. This page turns the Telecom Leader base case into a funnel, a team, a cadence and a first 90 days. Numbers come from [`model/operating_model.py`](../model/operating_model.py) and the "Operating model" sheet of the [Excel model](../model/gtm_model.xlsx).
 
 **What it shows**
 
 - **Market coverage, not sales capacity, looks like the binding constraint.** From FY30 about half of all core-market hospitals must hear the pitch every year.
-- **The team stays small because partners carry the field work.** Jio needs about 41 GTM staff at full pace in FY30 and 61 by FY32; partners supply about 100 implementers and 65 sellers.
+- **The team stays small because partners carry the field work.** Telecom Leader needs about 41 GTM staff at full pace in FY30 and 61 by FY32; partners supply about 100 implementers and 65 sellers.
 - **Direct sales pay for themselves only above a productivity floor** of about 22 hospitals per seller a year.
 
 The conversion and productivity inputs are my estimates (Low confidence). The pilot's first job is to replace them with measured rates.
@@ -42,12 +42,12 @@ Stages follow the sales playbook in the case: an owner conversation, a free two-
 | Partner firms | 35 | 80 | 120 | 130 | 140 | Case roadmap to FY30; estimate after |
 | Partner sellers | 14 | 36 | 54 | 63 | 65 | 40 wins a year each, less 20% for ramp-up and turnover |
 | Certified implementers | 24 | 60 | 88 | 100 | 104 | 25 go-lives a year each (case backup document, Section 9) |
-| **Jio direct sellers** | 7 | 14 | 17 | 18 | 19 | 36 wins a year each, less 20% |
-| **Jio partner managers** | 4 | 8 | 12 | 13 | 14 | One per 10 partner firms |
-| **Jio customer-success managers** | 2 | 5 | 12 | 20 | 28 | One per 250 live hospitals |
-| **Jio GTM headcount** | **13** | **27** | **41** | **51** | **61** | Sum of the three Jio rows |
+| **Telecom Leader direct sellers** | 7 | 14 | 17 | 18 | 19 | 36 wins a year each, less 20% |
+| **Telecom Leader partner managers** | 4 | 8 | 12 | 13 | 14 | One per 10 partner firms |
+| **Telecom Leader customer-success managers** | 2 | 5 | 12 | 20 | 28 | One per 250 live hospitals |
+| **Telecom Leader GTM headcount** | **13** | **27** | **41** | **51** | **61** | Sum of the three Telecom Leader rows |
 
-Implementers and partner sellers sit mostly with partners and are paid through partner margins (20% of year-1 fees plus a fixed fee per go-live), so they do not add to Jio's fixed costs.
+Implementers and partner sellers sit mostly with partners and are paid through partner margins (20% of year-1 fees plus a fixed fee per go-live), so they do not add to Telecom Leader's fixed costs.
 
 <img src="../assets/charts/channel_mix.png" alt="Stacked bar chart: share of new hospitals by channel, with certified partners rising from 45% to 60%" width="720">
 
@@ -55,7 +55,7 @@ Implementers and partner sellers sit mostly with partners and are paid through p
 
 R = responsible, A = accountable, C = consulted.
 
-| Activity | Jio direct sales | Jio partner managers | Certified partners | Jio field team | Jio customer success | Product partner |
+| Activity | Telecom Leader direct sales | Telecom Leader partner managers | Certified partners | Telecom Leader field team | Telecom Leader customer success | Product partner |
 |---|:-:|:-:|:-:|:-:|:-:|:-:|
 | Leads from associations, insurers and state agencies | C | A | R | | | |
 | Claims audit, demo, proposal: 10–50 beds | | A | R | | | C |
@@ -132,7 +132,7 @@ Added by the operating model:
 |---|---|---|
 | Overall conversion, conversation to signature | 15% (50% × 80% × 75% × 50%) | At 10%, FY32 needs 88% of the core market to hear the pitch: cut volume targets. At 25%, coverage falls to 35% and the plan is comfortable. |
 | Partner seller productivity | 40 wins a year | Lower productivity means more partner sellers or slower growth; partner economics need rechecking. |
-| Jio direct seller productivity and cost | 36 wins a year at ₹18 lakh loaded | Below about 22 wins a year, direct acquisition cost in the plan is understated. |
+| Telecom Leader direct seller productivity and cost | 36 wins a year at ₹18 lakh loaded | Below about 22 wins a year, direct acquisition cost in the plan is understated. |
 | Capacity lost to ramp-up and turnover | 20% | Higher turnover raises headcount roughly in proportion. |
 | Customer-success coverage | 250 live hospitals per manager | At 150, FY32 needs about 46 managers instead of 28. |
 | Partner firms per manager | 10 | At 6, FY32 needs about 24 partner managers instead of 14. |
